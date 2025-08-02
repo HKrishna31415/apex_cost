@@ -1,0 +1,5 @@
+{
+  "name": "Cost Breakdown Analysis Dashboard",
+  "description": "A dashboard application to visualize an in-depth cost breakdown analysis for a vapor recovery machine, featuring summaries, charts, and category details.",
+  "requestFramePermissions": []
+}
